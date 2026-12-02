@@ -11,7 +11,7 @@
 
 <img src="./assets/s-about-v3.svg" width="100%" alt="01 About. AI. Security. Taught and shipped." />
 
-I'm a **senior developer** and **senior academic staff member** at NMIT in Nelson, New Zealand, with more than 14 years in software, from mixed-reality research in Malaysia to VR & AR at Datacom and product development at fieldGO. I teach **software architecture**, **development and testing**, **embedded systems**, and **technical communication and leadership**, and I contribute to **Applied AI and Cybersecurity R&D** with NMIT and the **University of London**, where I'm studying an **MSc in Cybersecurity**. I'm also a member of the **AI Forum New Zealand** and serve on community boards across Nelson Tasman.
+I'm a **senior developer** and **senior academic staff member** at NMIT in Nelson, New Zealand, with more than 14 years in software spanning mixed-reality research, VR & AR, and product development. I teach **software architecture**, **development and testing**, **embedded systems**, and **technical communication and leadership**, and I contribute to **Applied AI and Cybersecurity R&D** with NMIT and the **University of London**, where I'm studying an **MSc in Cybersecurity**. I'm also a member of the **AI Forum New Zealand** and serve on community boards across Nelson Tasman.
 
 ```ts
 const ali = {
