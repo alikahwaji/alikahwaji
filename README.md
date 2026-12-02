@@ -1,28 +1,17 @@
-<!-- Header banner -->
+<a href="https://github.com/alikahwaji">
+  <img src="./assets/hero.svg" width="100%" alt="Ali Kahwaji. Teach the code. Build the future. Web developer and educator at NMIT, Nelson, New Zealand." />
+</a>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ali%20Kahwaji&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%E2%80%A2%20Educator%20%E2%80%A2%20AI%20Builder&descAlignY=58&descSize=18" alt="Ali Kahwaji banner" />
+  <a href="https://www.linkedin.com/in/ali-kahwaji-5b4619137/"><img src="https://img.shields.io/badge/LinkedIn-0b0b0c?style=for-the-badge&logo=linkedin&logoColor=7cc4fa" alt="LinkedIn" /></a>
+  <a href="https://x.com/kahwaji17"><img src="https://img.shields.io/badge/@kahwaji17-0b0b0c?style=for-the-badge&logo=x&logoColor=ecebe6" alt="X" /></a>
+  <a href="https://alikahwaji.github.io/neon-striker/"><img src="https://img.shields.io/badge/Play_Neon_Striker-0b0b0c?style=for-the-badge&logo=githubpages&logoColor=a78bfa" alt="Play Neon Striker" /></a>
+  <img src="https://img.shields.io/badge/NMIT-Nelson_NZ-0b0b0c?style=for-the-badge&logo=googlemaps&logoColor=7cc4fa" alt="NMIT, Nelson NZ" />
 </p>
 
-<!-- Animated typing intro -->
-<p align="center">
-  <a href="https://github.com/alikahwaji">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Web+developer+%26+tech+educator+%F0%9F%91%A8%E2%80%8D%F0%9F%8F%AB;Building+privacy-first+AI+tools+%F0%9F%A4%96;Teaching+the+next+generation+of+developers+%F0%9F%8C%B1;Husband%2C+father%2C+footballer+%26+hiker+%E2%9A%BD%F0%9F%A5%BE" alt="Typing intro" />
-  </a>
-</p>
+<img src="./assets/s-about.svg" width="100%" alt="01 About. Husband. Father. Developer. Teacher." />
 
-<!-- Quick links -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/ali-kahwaji-5b4619137/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/kahwaji17"><img src="https://img.shields.io/badge/@kahwaji17-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <img src="https://img.shields.io/badge/NMIT-Nelson%2C%20NZ-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Nelson, New Zealand" />
-  <img src="https://komarev.com/ghpvc/?username=alikahwaji&style=for-the-badge&color=blueviolet&label=Profile+views" alt="Profile views" />
-</p>
-
----
-
-## 👋 About me
-
-I'm a **web developer and educator** with a background in mobile development. I moved into web development as I watched web software take over the world, and now I spend my time **building AI-powered tools** and **teaching students to code** at NMIT in Nelson, New Zealand.
+I'm a **web developer and educator** with a background in mobile development. I moved into the web as I watched web software take over the world, and now I split my time between **building AI-powered tools** and **teaching students to ship real software** at NMIT in Nelson, New Zealand.
 
 ```ts
 const ali = {
@@ -34,63 +23,47 @@ const ali = {
 };
 ```
 
----
+<img src="./assets/stats.svg" width="100%" alt="494 repositories, 80 followers, infinite things still learning." />
 
-## 🛠️ Tech stack
+<img src="./assets/s-work.svg" width="100%" alt="02 Shipped. Things I've built and taught." />
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,python,html,css,dart,flutter,firebase,git,github,vscode&perline=7" alt="Tech stack" />
-  </a>
+  <a href="https://alikahwaji.github.io/neon-striker/"><img src="./assets/p-neon.svg" width="49%" alt="neon-striker: zero-dependency synthwave space shooter. Play live." /></a>
+  <a href="https://github.com/alikahwaji/rag-workshop-nodejs"><img src="./assets/p-rag.svg" width="49%" alt="rag-workshop-nodejs: students build a RAG chatbot API together." /></a>
+  <a href="https://github.com/alikahwaji/SDV503-Starter"><img src="./assets/p-sdv.svg" width="49%" alt="SDV503-Starter: a pro TypeScript starter for students." /></a>
+  <a href="https://github.com/alikahwaji/function-flow-js"><img src="./assets/p-flow.svg" width="49%" alt="function-flow-js: interactive JavaScript functions workshop." /></a>
 </p>
 
----
-
-## 🚀 Featured projects
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| 🤖 [**rag-workshop-nodejs**](https://github.com/alikahwaji/rag-workshop-nodejs) | Hands-on workshop where NMIT and high school students build a RAG-powered chatbot API together | Node.js · Express · OpenAI |
-| 🧩 [**function-flow-js**](https://github.com/alikahwaji/function-flow-js) | Interactive JavaScript functions workshop with console activities and peer coding challenges | JavaScript |
-| 🎮 [**neon-striker**](https://github.com/alikahwaji/neon-striker) | A neon-styled browser game | JavaScript |
-| 📚 [**SDV503-Starter**](https://github.com/alikahwaji/SDV503-Starter) | Starter kit for the SDV503 software development course | TypeScript |
-| 🔥 [**fireBaseTodoList**](https://github.com/alikahwaji/fireBaseTodoList) | Real-time to-do app backed by Firebase | JavaScript · Firebase |
-
 <details>
-<summary><b>🧑‍🏫 Teaching resources (click to expand)</b></summary>
+<summary><b>🧑‍🏫 More teaching resources</b></summary>
 <br>
 
 - [**JavaScriptBasics-**](https://github.com/alikahwaji/JavaScriptBasics-): JavaScript fundamentals for beginners
+- [**fireBaseTodoList**](https://github.com/alikahwaji/fireBaseTodoList): real-time to-do app backed by Firebase
 - [**Pair-Coding**](https://github.com/alikahwaji/Pair-Coding): pair programming exercises
 - [**web504-class**](https://github.com/alikahwaji/web504-class): WEB504 class examples
 - [**tasterSOne**](https://github.com/alikahwaji/tasterSOne): taster session for new students
 
 </details>
 
-<details>
-<summary><b>🔭 What I'm working on now (click to expand)</b></summary>
-<br>
-
-- An **artificial intelligence + mixed reality** research project
-- **Privacy-first AI tools** that run locally, such as a writing companion for students
-- AI-assisted workflows for **lesson design and classroom tools**
-
-</details>
-
----
-
-## 📊 GitHub stats
+<img src="./assets/s-stack.svg" width="100%" alt="03 Stack. Tools I reach for every day." />
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=alikahwaji&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,python,html,css,dart,flutter,firebase,git,github,vscode&perline=13&theme=dark" alt="TypeScript, JavaScript, Node.js, Express, Python, HTML, CSS, Dart, Flutter, Firebase, Git, GitHub, VS Code" />
 </p>
 
----
+<img src="./assets/s-now.svg" width="100%" alt="04 Now. On the workbench right now." />
 
-## 🤝 Let's collaborate
+- 🔭 An **artificial intelligence + mixed reality** research project
+- 🔒 **Privacy-first AI tools** that run locally, like a writing companion for students
+- 🧑‍🏫 AI-assisted workflows for **lesson design and classroom tools**
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=alikahwaji&hide_border=true&background=0B0B0C&ring=A78BFA&fire=A78BFA&currStreakNum=ECEBE6&sideNums=ECEBE6&currStreakLabel=7CC4FA&sideLabels=8B8B92&dates=8B8B92&stroke=1F1F24" alt="GitHub streak" />
+</p>
+
+<img src="./assets/s-contact.svg" width="100%" alt="05 Contact. Let's build something together." />
 
 I'm always happy to connect with **IT researchers, educators and developers** working on AI, mixed reality or better ways to teach code. Reach out on [LinkedIn](https://www.linkedin.com/in/ali-kahwaji-5b4619137/) or open an issue on any of my repos.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" />
-</p>
+<img src="./assets/footer.svg" width="100%" alt="Built in Nelson, NZ, between football and hiking." />
