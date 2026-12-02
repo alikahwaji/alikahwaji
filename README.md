@@ -1,5 +1,5 @@
 <a href="https://github.com/alikahwaji">
-  <img src="./assets/hero-v2.svg" width="100%" alt="Ali Kahwaji. Build with AI. Ship it secure. Developer and educator at NMIT, focused on AI and cybersecurity." />
+  <img src="./assets/hero-v3.svg" width="100%" alt="Ali Kahwaji. Write the code. Secure the AI. Senior developer and senior academic at NMIT, focused on AI and cybersecurity." />
 </a>
 
 <p align="center">
@@ -11,13 +11,13 @@
 
 <img src="./assets/s-about-v2.svg" width="100%" alt="01 About. AI. Security. Taught and shipped." />
 
-I'm a **developer and tertiary educator** at NMIT in Nelson, New Zealand. I teach **software architecture**, **software development and testing**, **embedded systems**, and **technical communication and leadership**, helping students grow into engineers who can design, build and explain systems with confidence.
+I'm a **senior developer** and **senior academic staff member** at NMIT in Nelson, New Zealand. I teach **software architecture**, **software development and testing**, **embedded systems**, and **technical communication and leadership**, helping students grow into engineers who can design, build and explain systems with confidence.
 
 Alongside teaching, I contribute to **Applied AI and Cybersecurity research and development** with **NMIT** and the **University of London**, and I'm a member of the **AI Forum New Zealand**. My work centres on AI that is genuinely useful, respects privacy, and is **secure by design**.
 
 ```ts
 const ali = {
-  role: "Developer & Tertiary Educator @ NMIT",
+  role: "Senior Developer & Senior Academic @ NMIT",
   teaches: [
     "Software Architecture",
     "Software Development & Testing",
