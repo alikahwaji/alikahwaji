@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/NMIT-Nelson_NZ-0b0b0c?style=for-the-badge&logo=googlemaps&logoColor=7cc4fa" alt="NMIT, Nelson NZ" />
 </p>
 
-<img src="./assets/s-about-v4.svg" width="100%" alt="01 About. Senior developer. Educator. Researcher." />
+<img src="./assets/s-about-v5.svg" width="100%" alt="01 About. while (curious) { code(); teach(); research(); }" />
 
 I'm a **senior developer** and **senior academic staff member** at NMIT in Nelson, New Zealand, with more than 14 years in software spanning mixed-reality research, VR & AR, and product development. I teach **software architecture**, **development and testing**, **embedded systems**, and **technical communication and leadership**, and I contribute to **Applied AI and Cybersecurity R&D** with NMIT and the **University of London**, where I'm studying an **MSc in Cybersecurity**. I'm also a member of the **AI Forum New Zealand** and serve on community boards across Nelson Tasman.
 
