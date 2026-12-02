@@ -58,10 +58,6 @@ const ali = {
 - 🔒 **Privacy-first AI tools** that run locally, like a writing companion for students
 - 🧑‍🏫 AI-assisted workflows for **lesson design and classroom tools**
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=alikahwaji&hide_border=true&background=0B0B0C&ring=A78BFA&fire=A78BFA&currStreakNum=ECEBE6&sideNums=ECEBE6&currStreakLabel=7CC4FA&sideLabels=8B8B92&dates=8B8B92&stroke=1F1F24" alt="GitHub streak" />
-</p>
-
 <img src="./assets/s-contact.svg" width="100%" alt="05 Contact. Let's build something together." />
 
 I'm always happy to connect with **IT researchers, educators and developers** working on AI, mixed reality or better ways to teach code. Reach out on [LinkedIn](https://www.linkedin.com/in/ali-kahwaji-5b4619137/) or open an issue on any of my repos.
