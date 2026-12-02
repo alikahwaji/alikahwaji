@@ -1,5 +1,5 @@
 <a href="https://github.com/alikahwaji">
-  <img src="./assets/hero-v4.svg" width="100%" alt="Ali Kahwaji. Engineer software. Secure AI systems. Senior developer and senior academic at NMIT, focused on AI and cybersecurity." />
+  <img src="./assets/hero-v5.svg" width="100%" alt="Ali Kahwaji. Engineer software. Secure AI systems. Senior developer and senior academic at NMIT, focused on AI and cybersecurity." />
 </a>
 
 <p align="center">
