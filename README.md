@@ -1,5 +1,5 @@
 <a href="https://github.com/alikahwaji">
-  <img src="./assets/hero.svg" width="100%" alt="Ali Kahwaji. Teach the code. Build the future. Web developer and educator at NMIT, Nelson, New Zealand." />
+  <img src="./assets/hero.svg" width="100%" alt="Ali Kahwaji. Build with AI. Ship it secure. Developer and educator at NMIT, focused on AI and cybersecurity." />
 </a>
 
 <p align="center">
@@ -9,14 +9,15 @@
   <img src="https://img.shields.io/badge/NMIT-Nelson_NZ-0b0b0c?style=for-the-badge&logo=googlemaps&logoColor=7cc4fa" alt="NMIT, Nelson NZ" />
 </p>
 
-<img src="./assets/s-about.svg" width="100%" alt="01 About. Husband. Father. Developer. Teacher." />
+<img src="./assets/s-about.svg" width="100%" alt="01 About. AI. Security. Taught and shipped." />
 
-I'm a **web developer and educator** with a background in mobile development. I moved into the web as I watched web software take over the world, and now I split my time between **building AI-powered tools** and **teaching students to ship real software** at NMIT in Nelson, New Zealand.
+I'm a **developer and educator** at NMIT in Nelson, New Zealand, focused on **artificial intelligence** and **cybersecurity**. I started in mobile development, moved into the web, and now build **privacy-first AI tools** and teach students to ship software that is **secure by default**.
 
 ```ts
 const ali = {
-  roles: ["Developer", "Teacher", "Husband", "Father"],
-  focus: ["AI & RAG apps", "Privacy-first tools", "Mixed reality", "Developer education"],
+  roles: ["Developer", "Educator"],
+  focus: ["AI & LLM apps", "Cybersecurity", "Privacy-first tools", "Mixed reality"],
+  principles: ["secure by default", "your data stays yours"],
   currentlyLearning: "everything 🤣",
   lookingFor: "collaboration with fellow IT researchers and educators",
   offline: ["⚽ football", "🥾 hiking"],
@@ -28,7 +29,7 @@ const ali = {
 <img src="./assets/s-work.svg" width="100%" alt="02 Shipped. Things I've built and taught." />
 
 <p align="center">
-  <a href="https://alikahwaji.github.io/neon-striker/"><img src="./assets/p-neon.svg" width="49%" alt="neon-striker: zero-dependency synthwave space shooter. Play live." /></a>
+  <a href="https://alikahwaji.github.io/neon-striker/"><img src="./assets/p-neon.svg" width="49%" alt="neon-striker: synthwave space shooter with a leaderboard locked down by hardened Firestore rules. Play live." /></a>
   <a href="https://github.com/alikahwaji/rag-workshop-nodejs"><img src="./assets/p-rag.svg" width="49%" alt="rag-workshop-nodejs: students build a RAG chatbot API together." /></a>
   <a href="https://github.com/alikahwaji/SDV503-Starter"><img src="./assets/p-sdv.svg" width="49%" alt="SDV503-Starter: a pro TypeScript starter for students." /></a>
   <a href="https://github.com/alikahwaji/function-flow-js"><img src="./assets/p-flow.svg" width="49%" alt="function-flow-js: interactive JavaScript functions workshop." /></a>
@@ -54,12 +55,13 @@ const ali = {
 
 <img src="./assets/s-now.svg" width="100%" alt="04 Now. On the workbench right now." />
 
-- 🔭 An **artificial intelligence + mixed reality** research project
+- 🛡️ **Securing AI apps**: safe handling of prompts, data and API keys in LLM-powered tools
 - 🔒 **Privacy-first AI tools** that run locally, like a writing companion for students
-- 🧑‍🏫 AI-assisted workflows for **lesson design and classroom tools**
+- 🔭 An **artificial intelligence + mixed reality** research project
+- 🧑‍🏫 Teaching **AI and secure coding** to the next generation of developers
 
 <img src="./assets/s-contact.svg" width="100%" alt="05 Contact. Let's build something together." />
 
-I'm always happy to connect with **IT researchers, educators and developers** working on AI, mixed reality or better ways to teach code. Reach out on [LinkedIn](https://www.linkedin.com/in/ali-kahwaji-5b4619137/) or open an issue on any of my repos.
+I'm always happy to connect with **IT researchers, educators and developers** working on AI, cybersecurity or better ways to teach code. Reach out on [LinkedIn](https://www.linkedin.com/in/ali-kahwaji-5b4619137/) or open an issue on any of my repos.
 
 <img src="./assets/footer.svg" width="100%" alt="Built in Nelson, NZ, between football and hiking." />
