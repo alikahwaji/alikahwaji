@@ -11,15 +11,22 @@
 
 <img src="./assets/s-about-v2.svg" width="100%" alt="01 About. AI. Security. Taught and shipped." />
 
-I'm a **developer and educator** at NMIT in Nelson, New Zealand, focused on **artificial intelligence** and **cybersecurity**. I started in mobile development, moved into the web, and now build **privacy-first AI tools** and teach students to ship software that is **secure by default**.
+I'm a **developer and tertiary educator** at NMIT in Nelson, New Zealand. I teach **software architecture**, **software development and testing**, **embedded systems**, and **technical communication and leadership**, helping students grow into engineers who can design, build and explain systems with confidence.
+
+Alongside teaching, I contribute to **Applied AI and Cybersecurity research and development**, and I'm a member of the **AI Forum New Zealand**. My work centres on AI that is genuinely useful, respects privacy, and is **secure by design**.
 
 ```ts
 const ali = {
-  roles: ["Developer", "Educator"],
-  focus: ["AI & LLM apps", "Cybersecurity", "Privacy-first tools", "Mixed reality"],
-  principles: ["secure by default", "your data stays yours"],
-  currentlyLearning: "everything 🤣",
-  lookingFor: "collaboration with fellow IT researchers and educators",
+  role: "Developer & Tertiary Educator @ NMIT",
+  teaches: [
+    "Software Architecture",
+    "Software Development & Testing",
+    "Embedded Systems",
+    "Technical Communication & Leadership",
+  ],
+  research: "Applied AI & Cybersecurity R&D",
+  memberOf: ["AI Forum New Zealand"],
+  principles: ["secure by design", "privacy first", "explain it simply"],
   offline: ["⚽ football", "🥾 hiking"],
 };
 ```
@@ -55,13 +62,13 @@ const ali = {
 
 <img src="./assets/s-now-v2.svg" width="100%" alt="04 Now. On the workbench right now." />
 
-- 🛡️ **Securing AI apps**: safe handling of prompts, data and API keys in LLM-powered tools
+- 🧪 **Applied AI & Cybersecurity R&D**: turning research into practical, secure AI systems
+- 🇳🇿 **AI Forum New Zealand** member, contributing to the conversation on responsible AI in Aotearoa
 - 🔒 **Privacy-first AI tools** that run locally, like a writing companion for students
 - 🔭 An **artificial intelligence + mixed reality** research project
-- 🧑‍🏫 Teaching **AI and secure coding** to the next generation of developers
 
 <img src="./assets/s-contact-v2.svg" width="100%" alt="05 Contact. Let's build something together." />
 
-I'm always happy to connect with **IT researchers, educators and developers** working on AI, cybersecurity or better ways to teach code. Reach out on [LinkedIn](https://www.linkedin.com/in/ali-kahwaji-5b4619137/) or open an issue on any of my repos.
+I'm always happy to connect with **IT researchers, educators and developers** working on applied AI, cybersecurity, embedded systems or better ways to teach software engineering. Reach out on [LinkedIn](https://www.linkedin.com/in/ali-kahwaji-5b4619137/) or open an issue on any of my repos.
 
 <img src="./assets/footer-v2.svg" width="100%" alt="Built in Nelson, NZ, between football and hiking." />
