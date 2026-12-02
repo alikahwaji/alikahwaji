@@ -13,7 +13,7 @@
 
 I'm a **developer and tertiary educator** at NMIT in Nelson, New Zealand. I teach **software architecture**, **software development and testing**, **embedded systems**, and **technical communication and leadership**, helping students grow into engineers who can design, build and explain systems with confidence.
 
-Alongside teaching, I contribute to **Applied AI and Cybersecurity research and development**, and I'm a member of the **AI Forum New Zealand**. My work centres on AI that is genuinely useful, respects privacy, and is **secure by design**.
+Alongside teaching, I contribute to **Applied AI and Cybersecurity research and development** with **NMIT** and the **University of London**, and I'm a member of the **AI Forum New Zealand**. My work centres on AI that is genuinely useful, respects privacy, and is **secure by design**.
 
 ```ts
 const ali = {
@@ -24,7 +24,7 @@ const ali = {
     "Embedded Systems",
     "Technical Communication & Leadership",
   ],
-  research: "Applied AI & Cybersecurity R&D",
+  research: "Applied AI & Cybersecurity R&D @ NMIT + University of London",
   memberOf: ["AI Forum New Zealand"],
   principles: ["secure by design", "privacy first", "explain it simply"],
   offline: ["⚽ football", "🥾 hiking"],
@@ -62,7 +62,7 @@ const ali = {
 
 <img src="./assets/s-now-v2.svg" width="100%" alt="04 Now. On the workbench right now." />
 
-- 🧪 **Applied AI & Cybersecurity R&D**: turning research into practical, secure AI systems
+- 🧪 **Applied AI & Cybersecurity R&D** with NMIT and the University of London: turning research into practical, secure AI systems
 - 🇳🇿 **AI Forum New Zealand** member, contributing to the conversation on responsible AI in Aotearoa
 - 🔒 **Privacy-first AI tools** that run locally, like a writing companion for students
 - 🔭 An **artificial intelligence + mixed reality** research project
