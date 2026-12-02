@@ -37,7 +37,7 @@ const ali = {
 <p align="center">
   <a href="https://alikahwaji.github.io/neon-striker/"><img src="./assets/p-neon-v3.svg" width="49%" alt="neon-striker: synthwave space shooter with a leaderboard locked down by hardened Firestore rules. Play live." /></a>
   <a href="https://github.com/alikahwaji/rag-workshop-nodejs"><img src="./assets/p-rag-v3.svg" width="49%" alt="rag-workshop-nodejs: students build a RAG chatbot API together." /></a>
-  <a href="https://github.com/alikahwaji/SDV503-Starter"><img src="./assets/p-sdv-v3.svg" width="49%" alt="SDV503-Starter: a pro TypeScript starter for students." /></a>
+  <a href="https://github.com/alikahwaji/VectorWrite"><img src="./assets/p-vector-v1.svg" width="49%" alt="VectorWrite: local, privacy-first AI writing companion for students." /></a>
   <a href="https://github.com/alikahwaji/function-flow-js"><img src="./assets/p-flow-v3.svg" width="49%" alt="function-flow-js: interactive JavaScript functions workshop." /></a>
 </p>
 
